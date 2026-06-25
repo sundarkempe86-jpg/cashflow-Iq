@@ -1,0 +1,26 @@
+# Maven
+target/
+*.class
+*.jar
+
+# Maven wrapper
+!mvn.bat
+!mysql.bat
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.swp
+
+# Frontend
+frontend/node_modules/
+frontend/build/
+
+# Environment / secrets
+.env
+*.env
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gray-900 text-white antialiased;
+    font-family: 'Inter', 'Segoe UI', system-ui, sans-serif;
+  }
+  * { box-sizing: border-box; }
+}
+
+@layer components {
+  .input-dark {
+    @apply w-full bg-gray-900 border border-gray-600 rounded-lg px-3 py-2
+           text-white text-sm placeholder-gray-500 focus:outline-none
+           focus:border-indigo-500 focus:ring-1 focus:ring-indigo-500
+           transition-colors;
+  }
+
+  .btn-primary {
+    @apply bg-indigo-600 hover:bg-indigo-700 text-white font-semibold
+           px-4 py-2 rounded-xl transition-colors disabled:opacity-50;
+  }
+
+  .card {
+    @apply bg-gray-800 rounded-xl border border-gray-700/50;
+  }
+
+  /* Scrollbar styling */
+  ::-webkit-scrollbar       { @apply w-1.5 h-1.5; }
+  ::-webkit-scrollbar-track { @apply bg-gray-900; }
+  ::-webkit-scrollbar-thumb { @apply bg-gray-600 rounded-full; }
+  ::-webkit-scrollbar-thumb:hover { @apply bg-gray-500; }
+}
+
+/* Smooth hover for table rows */
+.hover\:bg-gray-750:hover { background-color: #1f2937; }
